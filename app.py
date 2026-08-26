@@ -144,7 +144,7 @@ if st.button("🚀 开始生成核对报告", type="primary", use_container_widt
             st.divider() # 加一条华丽的分割线
 
             # --- 直接在网页上显示【缺席名单】 ---
-            st.subheader("🚨 该来没来 (缺席) 名单")
+            st.subheader("🚨 缺席名单")
             if not df_absent.empty:
                 # 使用 st.dataframe 展示表格，并让它自适应宽度
                 st.dataframe(df_absent, use_container_width=True)
